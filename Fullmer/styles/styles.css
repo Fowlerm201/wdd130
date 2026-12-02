@@ -29,9 +29,13 @@ body{
 }
 
 a {
-    color: #091120;
+    color: #E8EDF0;
     text-decoration: none;
     font-family: "poppins";
+}
+
+#header p {
+    color: #E8EDF0;
 }
 
 .nav {
@@ -78,6 +82,10 @@ h1 {
 footer {
     background: #006663;
     padding: 1px;
+}
+
+.copyright {
+    color: #F06B28;
 }
 
 #mainfooter {
