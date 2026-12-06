@@ -160,15 +160,99 @@ p {
     padding: 10px;
 }
 
-.client {
+.h-report {
     display: block;
     text-align: center;
-    margin: 20px auto;
+    margin: 10px auto;
     padding: 10px 20px;
-    background-color: #416242;
+    background-color: #85AD86;
     color: #DAE4D0;
     text-decoration: none;
-    font-size: 18px;
+    font-size: 22px;
+    font-family: "Original Surfer", "Rock Salt";
+}
+
+/* Client report styles */
+
+#report-content {
+    background: #e2e4d0;
+    width: 100%;
+    width: 900px;
+    margin: 0 auto;
+    padding: 0px 20px;
+}
+
+#r-body {
+    background: #627e8a;
+    width: 100%;
+}
+
+.report{
+    background: #6f7364;
+    display: grid;
+    grid-template-columns: 1fr;
+}
+
+.report a {
+    text-decoration: none;
+    color: #DAE4D0;
+    font-size: 20px;
+}
+
+.nav-links {
+    display: flex;
+    justify-content: space-around;
+    flex-direction: row;
+    align-items: left;
+    text-decoration: none;
+}
+
+.nav-links a {
+    padding: 0px;
+}
+
+.html_link {
+    display: block;
+    text-align: center;
+    background: #6f7364;
+    color: #e2e4d0;
+    text-decoration: none;
+    font-size: 15px;
     font-family: "Rock Salt", "Finlandica Headline";
-    border-radius: 5px;
+    padding: 5px;
+}
+
+#client, #developer, #general {
+    padding: 10px;
+}
+
+#client h3 {
+    font-family: "Titillium Web";
+    font-size: 22px;
+}
+
+#client p {
+    font-size: 15px;
+}
+
+#developer h3 {
+    font-family: "Titillium Web";
+    font-size: 22px;
+}
+
+#developer p {
+    font-size: 15px;
+}
+
+#general h3 {
+    font-family: "Titillium Web";
+    font-size: 22px;
+}
+
+#general p {
+    font-size: 15px;
+}
+
+.h-title {
+    font-size: 30px;
 }

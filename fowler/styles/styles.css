@@ -1,0 +1,225 @@
+@import url('https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@400;600;700&family=Original+Surfer&display=swap');
+/* HOME PAGE */
+/* nav / footer / header*/
+
+
+nav {
+    background-color: #2a2f22;
+    display: flex;
+    justify-content: space-around;
+    padding: 10px;
+    font-family: 'Original Surfer', sans-serif; 
+    margin: 10px;
+    text-align: center;
+    text-decoration: none;
+    border-radius: 15px;
+}
+nav a{
+    text-decoration: none;
+    color:#E0DBCC;
+    align-self: center;
+        padding: 10px;
+
+}
+
+nav a:hover {
+    background-color: #5e6a4d;
+    color: #2a2f22;
+}
+.logo {
+    
+    width: 150px;
+    height: auto;
+    margin: 20px;
+    border-radius: 20px;
+}
+
+/* Footer */
+
+footer {
+    background-color: #2A2F22;
+    color: #E0DBCC;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 40px;
+}
+
+footer .logo {
+    width: 80px;
+    height: auto;
+    margin: 0;
+}
+
+footer p {
+    margin: 0;
+}
+
+
+
+/* body / main content */
+
+body {
+    background-color: #F5F5DC;
+    font-family: 'Nunito Sans', sans-serif;
+     margin: 0px auto;
+    padding: 0px;
+    max-width: 1200px;
+
+}
+h1, h2, h3 {
+    font-family: 'Original Surfer', sans-serif;
+}
+
+
+/* Hero content */
+.hero {
+    background-color: #e0dbcc;
+    color: #2a2f22;
+    text-align: center;
+    padding: 30px 20px;
+}
+.hero h1 {
+    margin: 0;
+}
+.hero p {
+    margin: 10px 0px 20px;
+}
+.hero-image {
+ display: block;
+ width: auto;
+ max-width: 100%;
+ height: auto;
+ margin: 0 auto;
+}
+/* text */
+#text {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 40px;
+    padding: 40px;
+}
+#text .features { 
+    display: grid;
+    gap: 20px
+}
+#text .features h2 {
+    margin-top: 0;
+
+}
+#text p { 
+    line-height: 1.6;
+}
+#text .features section {
+    display: grid;
+    grid-template-columns: 45px 1fr;
+    column-gap: 15px;
+    align-items: start;
+}
+
+#text .feature-icon {
+    grid-column: 1;
+    grid-row: 1 / 3;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 45px;
+    height: 45px;
+    background-color: #E0DBCC;
+    border-radius: 8px;
+    font-size: 25px;
+}
+
+#text .features section h2,
+#text .features section p {
+    grid-column: 2;
+}
+
+#text .features section h2 {
+    margin: 0 0 8px;
+}
+
+#text .features section p {
+    margin: 0;
+}
+/*  */
+/* gallery home page */
+#gallery{
+    display: grid;
+   grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 10px;
+    background-color: #5e6a4d;
+    border: solid #2a2f22;
+    padding: 5px;
+}
+#gallery_header{
+    grid-column: 1/-1;
+    justify-self: center;
+}
+
+#gallery img {
+    width: 90%;
+    height: auto;
+    aspect-ratio: 4 / 3;
+    object-fit: cover;
+    display: block;
+    padding: 5px;
+    box-sizing: border-box;
+    justify-self: center;
+    border: solid 2px #000;
+   
+}
+@media (max-width: 600px) {
+    #text {
+        grid-template-columns: 1fr;
+        padding: 25px 20px;
+    }
+}
+
+
+/* Child page */
+/* State and National Parks cards */
+
+.parks-heading {
+    text-align: center;
+}
+
+.park-card {
+    display: grid;
+    grid-template-columns: 180px minmax(0, 1fr);
+    gap: 25px;
+    align-items: center;
+    margin: 20px;
+    padding: 20px;
+    background-color: #E0DBCC;
+    color: #2A2F22;
+}
+
+.park-card img {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+/* Stack park cards on smaller screens */
+
+@media (max-width: 600px) {
+    .park-card {
+        grid-template-columns: 1fr;
+    }
+}
+/* Footer on smaller screens */
+
+@media (max-width: 600px) {
+    footer {
+        flex-direction: column;
+        gap: 12px;
+        text-align: center;
+    }
+}
+
+@media (max-width: 600px) {
+    #gallery {
+        grid-template-columns: 1fr;
+    }
+}
